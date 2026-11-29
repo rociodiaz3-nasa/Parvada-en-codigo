@@ -2,7 +2,8 @@
 
 Instalación interactiva donde un algoritmo detecta y clasifica palomas en video, y la persona responde dibujando una paloma a mano que se proyecta junto a ellas y se lleva impresa en una boleta.
 
-![proyecto](./imagenes/proyecto.png)
+<img width="1028" height="702" alt="Captura de pantalla 2026-11-23 094547" src="https://github.com/user-attachments/assets/c1d7a4b5-dd06-466c-928f-327cea089377" />
+
 
 ## Acerca del proyecto
 
