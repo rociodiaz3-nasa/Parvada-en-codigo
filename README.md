@@ -111,9 +111,9 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 | Parte | Dónde corre | Lenguaje o herramienta | Archivo |
 | :--- | :--- | :--- | :--- |
 | Sensor de distancia | ESP32 | Arduino (C++) | [esp32_sensor_wifi.ino](./entregables/codigo/esp32_sensor_wifi/esp32_sensor_wifi.ino) |
-| Detección, proyección, sonido e impresión | computador | Python | [main.py](./entregables/codigo/main.py) |
+| Detección, proyección, sonido e impresión | computador | Python | [FINAL.py](./entregables/codigo/FINAL.py) |
 | Prueba de impresora | computador | Python | [probar_impresora_ble.py](./entregables/codigo/probar_impresora_ble.py) |
-| Interfaz de dibujo | iPad (navegador) | HTML, CSS, JS (servida por Flask desde main.py) | [main.py](./entregables/codigo/main.py) |
+| Interfaz de dibujo | iPad (navegador) | HTML, CSS, JS (servida por Flask desde FINAL.py) | [FINAL.py](./entregables/codigo/FINAL.py) |
 
 ### Dependencias
 
@@ -148,7 +148,7 @@ flowchart TD
 
 ### Explicación del código
 
-<!-- COMPLETAR: elegir 3 bloques de main.py, no pegar el código completo -->
+<!-- COMPLETAR: elegir 3 bloques de FINAL.py, no pegar el código completo -->
 
 #### Bloque 1: Detección y seguimiento de palomas
 
