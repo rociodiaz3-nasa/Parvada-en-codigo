@@ -18,9 +18,9 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 | Nombre | GitHub | Rol |
 | :--- | :--- | :--- |
 | Florencia Alvarado | [usuario-github](https://github.com/usuario-github) | investigación y prototipo |
-| Fernanda Aceituno | [usuario-github](https://github.com/usuario-github) | código y prototipo |
+| Fernanda Aceituno | [usuario-github](https://github.com/usuario-github) | prototipo |
 | Rocío Díaz | [usuario-github](https://github.com/usuario-github) | código y electrónica |
-| Catalina Toledo | [usuario-github](https://github.com/usuario-github) | prototipo |
+| Catalina Toledo | [usuario-github](https://github.com/usuario-github) | código y prototipo |
 
 ### Entregables
 
