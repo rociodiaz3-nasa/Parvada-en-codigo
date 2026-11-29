@@ -99,9 +99,8 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 | Sensor de distancia | HC-SR04 | 1 | $1.500 | $1.500 | https://afel.cl/products/sensor-de-ultrasonico-hc-sr04 |
 | Mini impresora térmica (incluye 11 rollos de papel térmico) | iPrint SC03h (BLE) | 1 | $7.990 | $7.990 | https://www.mercadolibre.cl/mini-impresora-termica-portatil-bluetooth-gatito-11-rollos-color-rosa/p/MLC33293088#reviews|
 | Tablet | iPad (Safari) | 1 | $0 | $0 | 
-| Computador | Python + YOLO | 1 | $0 | $0 |
+| Computador + parlantes | Python + YOLO | 1 | $0 | $0 |
 | Proyector | Epson EB L210W | 1 | $0 | $0 | 
-| Parlantes | modelo | 1 | $0 | $0 | 
 | **Total** | | | | **$17.490** | |
 
 ## Software
