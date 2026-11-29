@@ -206,11 +206,6 @@ Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, 
 
 <!-- COMPLETAR: qué logramos y cómo responde al problema y al concepto -->
 
-| | |
-| - | - |
-| ![vista general](./imagenes/resultado00.png) | ![detalle](./imagenes/boleta-ejemplo.png) |
-| ![en uso](./imagenes/resultado02.jpg) | ![montaje](./imagenes/resultado03.jpg) |
-
 ## Conclusiones
 
 ### Distancia entre premisa y resultado
