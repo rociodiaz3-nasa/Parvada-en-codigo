@@ -85,7 +85,7 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 
 ### Esquema general
 
-![esquema general](./imagenes/esquema-general.png)
+<img width="3080" height="1820" alt="Esquema general" src="https://github.com/user-attachments/assets/91edbf34-765d-4d40-a419-124fc9120b15" />
 
 ### Esquema electrónico
 
