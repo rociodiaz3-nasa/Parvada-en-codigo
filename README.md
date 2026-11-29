@@ -28,7 +28,7 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 - [Video](https://youtube.com/) <!-- COMPLETAR enlace -->
 - [Ficha tabloide](./entregables/ficha-tabloide.pdf) <!-- COMPLETAR: subir el PDF -->
 - [Código](./entregables/codigo/FINAL.py)
-- 
+  
 ## Concepto
 
 **Concepto aplicado**: El diálogo entre lo análogo y lo digital. Mientras el algoritmo observa y clasifica, el trazo hecho a mano devuelve la huella humana como protagonista.
