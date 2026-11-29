@@ -203,7 +203,9 @@ Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, 
 
 ## Resultado
 
-<!-- COMPLETAR: qué logramos y cómo responde al problema y al concepto -->
+Logramos una instalación que funciona de principio a fin. Un algoritmo detecta y numera a las palomas en el video, un sensor de distancia reconoce cuando una persona se acerca, la persona dibuja una paloma en el iPad y ese dibujo aparece sobre el video junto a las palomas reales. Al final, el dibujo se imprime como una boleta, con fecha, hora y una frase, que la persona se lleva.
+
+Responde al problema porque obliga a detenerse a mirar a un animal que normalmente se ignora: para dibujar una paloma hay que observarla y recordarla. Y responde al concepto porque contrapone lo digital, la detección y clasificación del algoritmo, con lo análogo, el trazo propio de cada persona y el objeto impreso que se lleva consigo.
 
 ## Conclusiones
 
