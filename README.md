@@ -68,7 +68,7 @@ Lo que nos interesó fue su comportamiento y, sobre todo cómo nos comportábamo
 
 ### Problema u oportunidad
 
-La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la mirada del algoritmo, que las detecta y clasifica, y la de una persona, que las dibuja.
+Las palomas son el animal más presente del espacio público y, a la vez, uno de los más ignorados. En nuestra visita a la Plaza de Armas, las personas las esquivaban, las espantaban o las veían como un estorbo, sin detenerse a mirarlas. Esto refleja una atención perdida hacia lo cotidiano. La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la mirada del algoritmo, que las detecta y clasifica, y la de una persona, que las dibuja.
 
 ### Objetivos
 
@@ -96,12 +96,12 @@ La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la 
 
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
-| Microcontrolador | ESP32 | 1 | $8.000 | $8.000 | https://afel.cl/products/placa-de-desarrollo-esp32-38p?variant=45125280596120&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKDqjuxdvilkX8DVYG1JGof4DOt8Uwpz6Xfcrn9i24dXHitM3JRQAg |
-| Sensor de distancia | HC-SR04 | 1 | $1.500 | $1.500 | https://afel.cl/products/sensor-de-ultrasonico-hc-sr04?variant=45125226365080&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_term=&utm_campaign=@+Smart+Shopping+2&utm_source=adwords&utm_medium=ppc&hsa_acc=1808722794&hsa_cam=19569174895&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=19560974580&gbraid=0AAAAADBMsFSTiJr2irVgoX-GhlgasPFFM&gclid=CjwKCAiAt6_YBhA7EiwAeGntHENBIWh9TJ1ItK8v2PppRnjxUZLx_xEFEEbgKBoL8PqJLvoePbXX-xoClZ0QAvD_BwE |
+| Microcontrolador | ESP32 | 1 | $8.000 | $8.000 | https://afel.cl/products/placa-de-desarrollo-esp32-38p |
+| Sensor de distancia | HC-SR04 | 1 | $1.500 | $1.500 | https://afel.cl/products/sensor-de-ultrasonico-hc-sr04 |
 | Mini impresora térmica (incluye 11 rollos de papel térmico) | iPrint SC03h (BLE) | 1 | $7.990 | $7.990 | https://www.mercadolibre.cl/mini-impresora-termica-portatil-bluetooth-gatito-11-rollos-color-rosa/p/MLC33293088#reviews|
 | Tablet | iPad (Safari) | 1 | $0 | $0 | 
 | Computador | Python + YOLO | 1 | $0 | $0 |
-| Proyector | modelo | 1 | $0 | $0 | 
+| Proyector | Epson EB L210W | 1 | $0 | $0 | 
 | Parlantes | modelo | 1 | $0 | $0 | 
 | **Total** | | | | **$17.490** | |
 
@@ -120,7 +120,7 @@ La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la 
 
 | Librería o programa | Versión | Para qué se usa |
 | --- | --- | --- |
-| Python | <!-- COMPLETAR --> | lenguaje principal |
+| Python | 3.15 | lenguaje principal |
 | OpenCV (`opencv-python`) | <!-- COMPLETAR --> | lectura de video y dibujo de cajas y efectos |
 | NumPy | <!-- COMPLETAR --> | operaciones sobre imágenes |
 | Ultralytics YOLO | <!-- COMPLETAR --> | detección de palomas |
@@ -151,35 +151,50 @@ flowchart TD
 
 <!-- COMPLETAR: elegir 3 bloques de main.py, no pegar el código completo -->
 
-#### Bloque 1
+#### Bloque 1: Detección y seguimiento de palomas
 
 ```python
-# fragmento de código
+res = model.predict(frame, imgsz=IMGSZ_ANALISIS, conf=CONF_ANALISIS, iou=IOU_NMS,
+                    classes=[CLASE_PALOMA] + list(CLASES_EXTRA), agnostic_nms=True, verbose=False)[0]
+xyxy, confs = _filtrar_detecciones(res)
+ids = seguidor.actualizar(xyxy, confs, M)
 ```
 
-Qué hace y por qué está hecho así.
+Cada cuadro del video pasa por YOLO, que devuelve las cajas donde cree ver un ave. Usamos una confianza baja para no perder palomas pequeñas o en vuelo, y `_filtrar_detecciones` descarta cajas imposiblemente grandes. Después un seguidor propio (`SeguidorAves`) asigna un número a cada paloma y lo mantiene entre cuadros, compensando el movimiento de la cámara. Así cada una conserva su "Paloma N" aunque se cruce con otra.
 
-#### Bloque 2
+#### Bloque 2: Sensor de distancia
 
 ```python
-# fragmento de código
+def registrar_distancia_wifi(val):
+    val = float(val)
+    if val < 2.0:
+        val = DISTANCIA_SIN_ECO_CM
+    val = min(val, DISTANCIA_SIN_ECO_CM)
+    recientes_wifi.append(val)
+    with lock_sensores:
+        distancia_actual = float(np.median(recientes_wifi))
 ```
 
-Qué hace y por qué está hecho así.
+El ESP32 mide la distancia con el HC-SR04 y la envía por Wi-Fi. El sensor entrega un 0 cuando no recibe eco, lo que significa que no hay nadie cerca, así que ese valor se convierte en "lejos". Además se promedian las últimas lecturas con la mediana, para que un dato falso no active ni apague la proyección por error. Cuando la distancia baja de 30 cm, el sistema inicia o avanza el video y sube el volumen.
 
-#### Bloque 3
+#### Bloque 3: Boleta impresa
 
 ```python
-# fragmento de código
+zona_w, zona_h = w - 2 * m, h - m - alto_frase - y
+esc = min(zona_w / float(dib.shape[1]), zona_h / float(dib.shape[0]))
+im = cv2.resize(dib.astype(np.uint8) * 255, (nw, nh), interpolation=cv2.INTER_AREA)
+pegar(im >= 110, m + (zona_w - nw) // 2, y + (zona_h - nh) // 2)
 ```
 
-Qué hace y por qué está hecho así.
+La boleta mide 3 × 5,7 cm. El código calcula el espacio que queda entre el título y la frase, reduce el dibujo para que quepa sin deformarse y lo centra. Después lo convierte a blanco y negro puro (`>= 110`), porque la impresora térmica solo imprime puntos negros. La fecha, el título y una frase elegida al azar se arman en la misma matriz de píxeles, y todo se envía por Bluetooth.
 
 ## Proceso
 
 ### Etapa inicial
 
-<!-- COMPLETAR: primeras ideas, lo que se descartó y por qué -->
+Nuestra primera idea era traducir el comportamiento de las palomas a sonido. El algoritmo ya clasificaba dos estados, caminando y aleteando, y queríamos que cada uno sonara distinto: cuando una paloma aleteara, saldrían notas musicales, y entre todas formarían una "melodía" que cambiaba según lo que hacía la parvada.
+
+Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, el contador, el dibujo proyectado y las notas, había demasiado contenido visual y auditivo al mismo tiempo, y la persona no habría sabido a qué prestar atención. Preferimos dejar el sonido como una música ambiente que sube cuando alguien se acerca, y que el protagonismo lo tuviera el dibujo.
 
 ### Imágenes
 
