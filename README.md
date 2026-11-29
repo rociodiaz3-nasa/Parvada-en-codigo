@@ -232,7 +232,7 @@ Se aleja en que la participación del público pasó a ser lo principal. Incorpo
 
 | IA | Licencia | Problema a resolver | Qué usamos o descartamos |
 | :--- | :--- | :--- | :--- |
-| Claude (Anthropic) | Pro | Tracking de palomas con YOLO, implementación de página web y conexión a bluetooth de la impresora | **Usamos:** el seguimiento de palomas con YOLO, el servidor Flask con la página de dibujo, la conexión Bluetooth a la impresora y el sonido de fondo que sube con el sensor. Los fuimos ajustando probando el sistema, por ejemplo la forma de las cajas, el volumen y el diseño de la boleta.<br>**Descartamos:** la música generada por los estados de las palomas, el inicio con un pulso manual y la versión donde el público describía a las palomas con una palabra, porque el dibujo comunicaba mejor nuestro concepto. |
+| Claude (Anthropic) | Pro | Tracking de palomas con YOLO, implementación de página web y conexión a bluetooth de la impresora | **Usamos:** el seguimiento de palomas con YOLO, el servidor Flask con la página de dibujo, la conexión Bluetooth a la impresora y el sonido de fondo que sube con el sensor. Los fuimos ajustando probando el sistema, por ejemplo la forma de las cajas, el volumen y el diseño de la boleta.<br>**Descartamos:** el inicio con un pulso manual y la versión donde el público describía a las palomas con una palabra, porque el dibujo comunicaba mejor nuestro concepto. |
 
 ### Prompts utilizados
 
