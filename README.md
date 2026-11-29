@@ -210,15 +210,23 @@ Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, 
 
 ### Distancia entre premisa y resultado
 
-<!-- COMPLETAR -->
+Partimos pensando en que el algoritmo observara a las palomas y que su comportamiento, caminando o aleteando, se tradujera en sonido, con notas musicales que formaran una melodía. El resultado se parece a esa premisa en lo central: el sistema detecta, numera y clasifica a las palomas, y esa mirada del algoritmo sigue siendo el punto de partida de la instalación.
+
+Se aleja en que la participación del público pasó a ser lo principal. Incorporamos el dibujo en el iPad, que se proyecta junto a las palomas reales, y la boleta impresa que la persona se lleva. El sonido dejó de expresar el comportamiento de las palomas y quedó como un ambiente que sube cuando alguien se acerca. Así, pasamos de una instalación donde el algoritmo era el protagonista a una donde el trazo de cada persona dialoga con él.
 
 ### Cosas no conseguidas
 
-<!-- COMPLETAR -->
+- **Traducir el comportamiento de las palomas en música.** Era nuestra idea inicial y la descartamos: sumada al dibujo, había demasiado contenido visual y auditivo al mismo tiempo.
+- **Alternar varias plantillas de boleta.** Evaluamos tener distintos diseños que se fueran turnando, pero quedamos con una sola plantilla, con una frase distinta cada vez.
+- **Una detección perfecta.** El algoritmo a veces confunde o pierde a una paloma cuando se cruzan o vuelan muy rápido, y su caja puede cambiar de forma. Mejoramos el seguimiento y estabilizamos las cajas, pero no logramos eliminar del todo esos errores.
 
 ### Descubrimientos al trabajar
 
-<!-- COMPLETAR -->
+- **Menos contenido comunica mejor.** Al sacar la música por estados y dejar el sonido como ambiente, el dibujo y las palomas se entendieron mejor.
+- **Un sensor necesita filtrar sus datos.** Las lecturas de distancia a veces llegaban erróneas o en cero, y promediarlas con la mediana evitó activaciones por error.
+- **Cuidar la electrónica.** El pin ECHO del sensor entrega 5 V y el ESP32 tolera 3,3 V, por lo que fue necesario usar un divisor de voltaje.
+- **La impresora térmica tiene sus límites.** Solo imprime puntos negros, así que el dibujo debe convertirse a blanco y negro, y la tipografía se ve bien solo en ciertos tamaños.
+- **Probar con las personas.** Ver cómo se acercaban y dibujaban nos mostró cosas que no se notan al programar solas, como los tiempos de cada interacción.
 
 ## Uso de IA
 
