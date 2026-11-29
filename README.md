@@ -88,7 +88,7 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 
 ### Esquema electrónico
 
-<!-- COMPLETAR: esquema del ESP32 + HC-SR04 -->
+<img width="1295" height="567" alt="image" src="https://github.com/user-attachments/assets/b5f247d9-e83d-4a7d-9888-57ddfcd9391e" />
 
 ![esquema electrónico](./imagenes/esquema-electronico.png)
 
