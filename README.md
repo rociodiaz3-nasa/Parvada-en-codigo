@@ -88,9 +88,7 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 
 ### Esquema electrónico
 
-<img width="1295" height="567" alt="image" src="https://github.com/user-attachments/assets/b5f247d9-e83d-4a7d-9888-57ddfcd9391e" />
-
-![esquema electrónico](./imagenes/esquema-electronico.png)
+<img width="3256" height="1632" alt="Diagrama del sistema electrónico" src="https://github.com/user-attachments/assets/8832b598-7913-4e39-acf2-afcebf01618a" />
 
 ### Bill of materials
 
@@ -121,14 +119,14 @@ Las palomas son el animal más presente del espacio público y, a la vez, uno de
 | Librería o programa | Versión | Para qué se usa |
 | --- | --- | --- |
 | Python | 3.15 | lenguaje principal |
-| OpenCV (`opencv-python`) | <!-- COMPLETAR --> | lectura de video y dibujo de cajas y efectos |
-| NumPy | <!-- COMPLETAR --> | operaciones sobre imágenes |
-| Ultralytics YOLO | <!-- COMPLETAR --> | detección de palomas |
-| Flask | <!-- COMPLETAR --> | servidor de la página de dibujo |
-| pygame | <!-- COMPLETAR --> | sonido ambiente |
-| Pillow | <!-- COMPLETAR --> | render de la boleta |
-| bleak | <!-- COMPLETAR --> | impresión por Bluetooth (BLE) |
-| Arduino IDE + soporte ESP32 | <!-- COMPLETAR --> | programar el sensor |
+| OpenCV | 5.0.0.93 | lectura de video y dibujo de cajas y efectos |
+| NumPy | 2.5.4 | operaciones sobre imágenes |
+| Ultralytics YOLO | 8.4.208 | detección de palomas |
+| Flask | 3.1.3 | servidor de la página de dibujo |
+| pygame | 2.5.8 | sonido ambiente |
+| Pillow | 13.0.0 | render de la boleta |
+| bleak | 3.1.0 | impresión por Bluetooth (BLE) |
+| Arduino IDE + soporte ESP32 | 2.3.10 | programar el sensor |
 
 ### Diagrama de flujo
 
@@ -230,17 +228,23 @@ Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, 
 
 | IA | Licencia | Problema a resolver | Qué usamos o descartamos |
 | :--- | :--- | :--- | :--- |
-| Claude (Anthropic) | <!-- COMPLETAR: gratuita / pagada --> | <!-- COMPLETAR --> | <!-- COMPLETAR --> |
+| Claude (Anthropic) | Pro | Tracking de palomas con YOLO, implementación de página web y conexión a bluetooth de la impresora | <!-- COMPLETAR --> |
 
 ### Prompts utilizados
 
 #### Prompt 1
 
-> <!-- COMPLETAR -->
+> Necesito un programa en Python para una instalación interactiva. Debe reproducir videos de palomas en loop y usar YOLO para detectar y seguir a cada paloma, dibujando un recuadro celeste con el texto "Paloma N" y un contador total. Un sensor de distancia HC-SR04 conectado a un ESP32 envía la distancia por Wi-Fi: cuando alguien se acerca a 30 cm o menos, el video debe iniciarse o avanzar al siguiente. Un servidor Flask debe mostrar en un iPad una página donde la persona dibuja una paloma y la envía; ese dibujo debe aparecer sobre el video con tamaño y posición aleatorios y desaparecer a los 15 segundos. Además, debe reproducir un sonido de fondo en loop, con volumen bajo en reposo y alto cuando alguien se acerca. Por último, debe imprimir el dibujo por Bluetooth en una mini impresora térmica, como una boleta de 3 × 5,7 cm con título: "Mi paloma", fecha, hora y una frase.
 
 ### Código entregado por IA
 
-- [main.py](./entregables/codigo/main.py): <!-- COMPLETAR: qué funciones entregó la IA y qué les modificamos -->
+- [FINAL.py](./entregables/codigo/FINAL.py): la IA escribió la estructura completa del programa:
+  - `analizar_video` y `SeguidorAves`: detección y seguimiento de las palomas con YOLO, con el número de cada una ("Paloma N").
+  - `hilo_lectura_esp32` y `registrar_distancia_wifi`: lectura de la distancia que envía el sensor.
+  - `Audio`: sonido de fondo en bucle, con volumen bajo en reposo y alto cuando alguien se acerca.
+  - `iniciar_servidor_flask` y `superponer_dibujos`: servidor que recibe el dibujo del iPad y lo proyecta sobre el video.
+  - `efecto_vhs` y `mascara_pasto`: efectos visuales del video.
+  - `_pagina_boleta` y `_enviar_a_impresora`: armado de la boleta y envío a la impresora por Bluetooth.
 
 ## Referentes y bibliografía
 
