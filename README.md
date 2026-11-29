@@ -78,8 +78,7 @@ La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la 
 
 ### Objetivos de Desarrollo Sostenible
 
-- **[ODS X: nombre](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. <!-- COMPLETAR -->
-- **[ODS X: nombre](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. <!-- COMPLETAR -->
+- **[ODS 9: Industria, Innovación e Infraestructura](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. 
 
 ## Sistema
 
@@ -97,15 +96,14 @@ La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la 
 
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
-| Microcontrolador | ESP32 | 1 | $0 | $0 | https:// |
-| Sensor de distancia | HC-SR04 | 1 | $0 | $0 | https:// |
-| Mini impresora térmica | iPrint SC03h (BLE) | 1 | $0 | $0 | https:// |
-| Papel térmico | rollo | 1 | $0 | $0 | https:// |
-| Tablet | iPad (Safari) | 1 | $0 | $0 | https:// |
-| Computador | Python + YOLO | 1 | $0 | $0 | https:// |
-| Proyector | modelo | 1 | $0 | $0 | https:// |
-| Parlantes | modelo | 1 | $0 | $0 | https:// |
-| **Total** | | | | **$0** | |
+| Microcontrolador | ESP32 | 1 | $8.000 | $8.000 | https://afel.cl/products/placa-de-desarrollo-esp32-38p?variant=45125280596120&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKDqjuxdvilkX8DVYG1JGof4DOt8Uwpz6Xfcrn9i24dXHitM3JRQAg |
+| Sensor de distancia | HC-SR04 | 1 | $1.500 | $1.500 | https://afel.cl/products/sensor-de-ultrasonico-hc-sr04?variant=45125226365080&country=CL&currency=CLP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_term=&utm_campaign=@+Smart+Shopping+2&utm_source=adwords&utm_medium=ppc&hsa_acc=1808722794&hsa_cam=19569174895&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=19560974580&gbraid=0AAAAADBMsFSTiJr2irVgoX-GhlgasPFFM&gclid=CjwKCAiAt6_YBhA7EiwAeGntHENBIWh9TJ1ItK8v2PppRnjxUZLx_xEFEEbgKBoL8PqJLvoePbXX-xoClZ0QAvD_BwE |
+| Mini impresora térmica (incluye 11 rollos de papel térmico) | iPrint SC03h (BLE) | 1 | $7.990 | $7.990 | https://www.mercadolibre.cl/mini-impresora-termica-portatil-bluetooth-gatito-11-rollos-color-rosa/p/MLC33293088#reviews|
+| Tablet | iPad (Safari) | 1 | $0 | $0 | 
+| Computador | Python + YOLO | 1 | $0 | $0 |
+| Proyector | modelo | 1 | $0 | $0 | 
+| Parlantes | modelo | 1 | $0 | $0 | 
+| **Total** | | | | **$17.490** | |
 
 ## Software
 
