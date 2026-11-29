@@ -61,7 +61,7 @@ Público general, que se detiene a mirar y es invitado a participar. La interacc
 
 ### Trabajo de campo
 
-Nos tocó Plaza de Armas. Fuimos el 23 de Octubre, solo a observar. Lo que más encontramos fueron palomas: eran la mayoría de los animales presentes, y se adueñaban del lugar. Se adaptan a las personas o, más bien, nosotras nos adaptamos a ellas: tratando de evitarlas, esquivando su aleteo y observando cómo se paraban en las ramas de los árboles.
+Como inicio, nos tocó Plaza de Armas. Fuimos el 23 de Octubre solo a observar. Lo que más encontramos fueron palomas: eran la mayoría de los animales presentes, y se adueñaban del lugar. Se adaptan a las personas o, más bien, nosotras nos adaptamos a ellas: tratando de evitarlas, esquivando su aleteo y observando cómo se paraban en las ramas de los árboles.
 
 Lo que nos interesó fue su comportamiento y, sobre todo cómo nos comportábamos nosotras a su alrededor. Además, notamos que mucha gente las ve como un estorbo: son un animal de cierta forma abandonado por la persona común, sin un objetivo claro como cuando eran mensajeras de guerra. Por eso decidimos hacerlas el centro de nuestro proyecto.
 
