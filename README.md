@@ -6,21 +6,21 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 
 ## Acerca del proyecto
 
-- **Grupo XX** <!-- COMPLETAR -->
+- **Grupo 06** 
 - Curso: Taller 4: Problema y concepto, DIS09221_C07, 2026-2
 - Docentes: Carolina Pino y Felipe Roa
 - Ayudante: Santiago Gaete
-- Tema asignado: <!-- COMPLETAR -->
+- Tema asignado: Mascotas, simulación y apariencia
 - Lugar asignado: <!-- COMPLETAR -->
 
 ### Integrantes
 
 | Nombre | GitHub | Rol |
 | :--- | :--- | :--- |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | investigación |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | código y electrónica |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | diseño gráfico |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | prototipo |
+| Florencia Alvarado | [usuario-github](https://github.com/usuario-github) | investigación y prototipo |
+| Fernanda Aceituno | [usuario-github](https://github.com/usuario-github) | código y prototipo |
+| Rocío Díaz | [usuario-github](https://github.com/usuario-github) | código y electrónica |
+| Catalina Toledo | [usuario-github](https://github.com/usuario-github) | prototipo |
 
 ### Entregables
 
@@ -34,14 +34,14 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 
 ### Descripción
 
-La instalación proyecta videos de palomas sobre los que un algoritmo (YOLO) dibuja cajas, números y etiquetas, es decir, las convierte en datos. Cuando una persona se acerca, puede dibujar su propia paloma en un iPad. Ese dibujo aparece sobre el video, conviviendo con las palomas reales, y se imprime como una boleta que la persona se lleva.
+La instalación proyecta videos de palomas sobre los que un algoritmo (YOLO) dibuja cajas, números y etiquetas: las convierte en datos. Cuando una persona se acerca, puede dibujar su propia paloma en una página web. Ese dibujo aparece sobre el video, conviviendo con las palomas reales, y se imprime como una boleta que la persona se lleva.
 
 ### Implementación
 
 1. El video de palomas se reproduce en loop con el sonido ambiente en volumen bajo.
 2. La persona se acerca (≤ 30 cm del sensor): sube el volumen y se inicia o avanza la proyección.
 3. Dibuja una paloma en una página web desde el iPad.
-4. El dibujo se proyecta sobre el video durante unos segundos.
+4. El dibujo se proyecta sobre el video durante 15 segundos.
 5. El código lo convierte a blanco y negro y lo imprime como boleta, con fecha, hora y una frase.
 
 - **Input**: dibujo de la persona (página web en iPad) y distancia (sensor ultrasónico HC-SR04 en un ESP32).
@@ -54,23 +54,27 @@ La instalación proyecta videos de palomas sobre los que un algoritmo (YOLO) dib
 
 ### Persona Usuaria Objetivo
 
-<!-- COMPLETAR: quién lo usa y en qué situación -->
+Público general, que se detiene a mirar y es invitado a participar. La interacción es breve, intuitiva y deja un objeto: la boleta.
 
 ## Contexto y problema
 
 ### Trabajo de campo
 
-<!-- COMPLETAR: cuándo fuimos, qué observamos, con quiénes hablamos, qué encontramos -->
+Nos tocó Plaza de Armas. Fuimos el 23 de Octubre, solo a observar. Lo que más encontramos fueron palomas: eran la mayoría de los animales presentes, y se adueñaban del lugar. Se adaptan a las personas o, más bien, nosotras nos adaptamos a ellas: tratando de evitarlas, esquivando su aleteo y observando cómo se paraban en las ramas de los árboles.
+
+Lo que nos interesó fue su comportamiento y, sobre todo cómo nos comportábamos nosotras a su alrededor. Además, notamos que mucha gente las ve como un estorbo: son un animal de cierta forma abandonado por la persona común, sin un objetivo claro como cuando eran mensajeras de guerra. Por eso decidimos hacerlas el centro de nuestro proyecto.
 
 ![trabajo de campo](./imagenes/campo.jpg)
 
 ### Problema u oportunidad
 
-<!-- COMPLETAR: un párrafo -->
+La oportunidad está en volver a hacerlas visibles, poniendo frente a frente la mirada del algoritmo, que las detecta y clasifica, y la de una persona, que las dibuja.
 
 ### Objetivos
 
-<!-- COMPLETAR: de uno a tres puntos -->
+1. Hacer visibles a las palomas, un animal cotidiano que las personas suelen ignorar, invitando al público a detenerse a observarlas.
+2. Contraponer la mirada del algoritmo, que detecta y clasifica, con la de la persona, que dibuja y recuerda.
+3. Devolver un objeto físico, la boleta, que traslade la experiencia digital a algo que se pueda guardar.
 
 ### Objetivos de Desarrollo Sostenible
 
