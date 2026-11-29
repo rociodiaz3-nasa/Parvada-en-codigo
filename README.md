@@ -18,7 +18,7 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 | Nombre | GitHub | Rol |
 | :--- | :--- | :--- |
 | Florencia Alvarado | [usuario-github](https://github.com/usuario-github) | investigación y prototipo |
-| Fernanda Aceituno | [usuario-github](https://github.com/usuario-github) | prototipo |
+| Fernanda Aceituno | [usuario-github](https://github.com/usuario-github) | investigación y prototipo |
 | Rocío Díaz | [usuario-github](https://github.com/usuario-github) | código y electrónica |
 | Catalina Toledo | [usuario-github](https://github.com/usuario-github) | código y prototipo |
 
@@ -30,7 +30,7 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 
 ## Concepto
 
-**Concepto aplicado**: el diálogo entre lo análogo y lo digital. Mientras el algoritmo observa y clasifica, el trazo hecho a mano devuelve la huella humana como protagonista.
+**Concepto aplicado**: El diálogo entre lo análogo y lo digital. Mientras el algoritmo observa y clasifica, el trazo hecho a mano devuelve la huella humana como protagonista.
 
 ### Descripción
 
@@ -50,7 +50,7 @@ La instalación proyecta videos de palomas sobre los que un algoritmo (YOLO) dib
 
 ### Fundamentación
 
-<!-- COMPLETAR: qué nos motivó y por qué es relevante -->
+Las palomas eran el animal más presente en nuestras salidas a terreno y, a la vez, el más ignorado: convivían con las personas sin ser mascota de nadie. Quisimos devolverles la atención, contraponiendo la mirada del algoritmo, que las clasifica, con la de una persona que las dibuja. Es relevante porque nos invita a volver a mirar lo cotidiano, a lo que nos acompaña cada día pero no le tomamos suficiente atención, ignorando que también son parte de nuestro entorno y compañeros de convivencia.
 
 ### Persona Usuaria Objetivo
 
