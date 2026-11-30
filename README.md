@@ -198,8 +198,8 @@ Descartamos esa idea cuando incorporamos el dibujo del público. Con las cajas, 
 
 |  |  |  |
 | - | - | - |
-| ![proceso](./imagenes/proceso00.jpg) | ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) |
-| ![proceso](./imagenes/proceso03.jpg) | ![proceso](./imagenes/proceso04.jpg) | ![proceso](./imagenes/proceso05.jpg) |
+| ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) | ![proceso](./imagenes/proceso03.jpg) |
+| ![proceso](./imagenes/proceso04.jpg) | ![proceso](./imagenes/proceso05.jpg) | ![proceso](./imagenes/proceso06.jpg) |
 
 ## Resultado
 
