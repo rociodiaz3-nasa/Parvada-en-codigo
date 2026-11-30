@@ -1,4 +1,4 @@
-# parvada-en-codigo
+# Parvada-en-código
 
 Instalación interactiva donde un algoritmo detecta y clasifica palomas en video, y la persona responde dibujando una paloma a mano que se proyecta junto a ellas y se lleva impresa en una boleta.
 
