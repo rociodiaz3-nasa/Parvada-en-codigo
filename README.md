@@ -225,7 +225,6 @@ Se aleja en que la participación del público pasó a ser lo principal. Incorpo
 
 - **Menos contenido comunica mejor.** Al sacar la música por estados y dejar el sonido como ambiente, el dibujo y las palomas se entendieron mejor.
 - **Un sensor necesita filtrar sus datos.** Las lecturas de distancia a veces llegaban erróneas o en cero, y promediarlas con la mediana evitó activaciones por error.
-- **Cuidar la electrónica.** El pin ECHO del sensor entrega 5 V y el ESP32 tolera 3,3 V, por lo que fue necesario usar un divisor de voltaje.
 - **La impresora térmica tiene sus límites.** Solo imprime puntos negros, así que el dibujo debe convertirse a blanco y negro, y la tipografía se ve bien solo en ciertos tamaños.
 - **Probar con las personas.** Ver cómo se acercaban y dibujaban nos mostró cosas que no se notan al programar solas, como los tiempos de cada interacción.
 
