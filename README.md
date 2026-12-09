@@ -25,8 +25,18 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 ### Entregables
 
 - [Video](https://youtube.com/) <!-- COMPLETAR enlace -->
-- [Ficha tabloide](./entregables/ficha-tabloide.pdf) <!-- COMPLETAR: subir el PDF -->
+- [Ficha tabloide](./entregables/ficha-tabloide.pdf)
 - [Código](./entregables/codigo/FINAL.py)
+
+### Ficha tabloide
+
+| 01 · Descripción | 02 · Implementación |
+| :---: | :---: |
+| ![Ficha tabloide, página 1: descripción](./entregables/ficha-tabloide/pagina-1.png) | ![Ficha tabloide, página 2: implementación](./entregables/ficha-tabloide/pagina-2.png) |
+
+| 03 · Fundamentación | 04 · Sistema |
+| :---: | :---: |
+| ![Ficha tabloide, página 3: fundamentación](./entregables/ficha-tabloide/pagina-3.png) | ![Ficha tabloide, página 4: sistema](./entregables/ficha-tabloide/pagina-4.png) |
   
 ## Concepto
 
