@@ -12,8 +12,7 @@ Instalación interactiva donde un algoritmo detecta y clasifica palomas en video
 - Docentes: Carolina Pino y Felipe Roa
 - Ayudante: Santiago Gaete
 - Tema asignado: Mascotas, simulación y apariencia
-- Lugar asignado: <!-- COMPLETAR -->
-
+- Lugar asignado: Plaza de Armas
 ### Integrantes
 
 | Nombre | GitHub | Rol |
